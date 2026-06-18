@@ -1,0 +1,2 @@
+--Predict the discount amount 
+--based on the 3 variables (Cost Price	,Sale Price	,PC Market Price)
